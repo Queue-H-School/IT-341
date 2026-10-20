@@ -62,8 +62,7 @@ Unspecified Address $\rightarrow$ ::/128
 \- local to a router  
 \- used only for neighbor discovery and next hop configuration  
 \- (IPv4) assigned when no IP address is DHCP or statically defined (APIPA)  
-==169.254.0.0/16==  
-==FE80::/10==
+==169.254.0.0/16==  and ==FE80::/10==
 
 #### Multicasting
 <u>IPv4 Multicast</u>  
@@ -74,7 +73,7 @@ Unspecified Address $\rightarrow$ ::/128
 ==224-239==
 
 <u>IPv6 Multicast</u>  
-\- superset of link-local, a couple of other types of  
+\- superset of link-local, a couple of other types of "link"  
 ==FF00::/8== 
 
 <u>IPv6 Multicast All Groups</u>  
@@ -277,3 +276,7 @@ SMB: printing
 **110**: POP2  
 **143**: IMAP  
 **443**: HTTPS  
+
+Well-Known: 0  
+Registered: 1024  
+Dynamic: 49152-65,535

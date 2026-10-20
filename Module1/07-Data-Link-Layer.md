@@ -9,7 +9,8 @@
 **Logical Link Control (LLC)**  
 \- communicates between networking software (upper layers) and device hardware (lower layers)  
 \- primarily concerned with (de)multiplexing data  
-\- handles flow control and error management (except CSMA/CA)
+\- handles flow control  
+\- add Layer 2 control information to help deliver packet
 
 <u>Router Layer 2 Functions</u>  
 \- accepts a frame from the network medium  
@@ -39,7 +40,9 @@ Ring: Bus but the two ends connect
 ex: extended star
 
 ## Media Access Control (MAC)
-\- controls hardware interaction with wire(less) transmission medium
+\- controls hardware interaction with wire(less) transmission medium  
+\- data encapsulation (delimiting, addressing, error detection)  
+\- full-duplex communications (most of them) do not require access control
 
 <u>Main Functions</u>  
 \- frame delimiting and recognition  

@@ -152,3 +152,9 @@ A generalization for a type of data (i.e. segment, packet, frame, bit) being tra
 *Carrier Sense Multiple Access, CSMA*
 
 Methods of detecting collisions: either detection or avoidance
+
+---
+
+# MDIX
+
+Medium-Dependent Interface Crossover
