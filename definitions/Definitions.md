@@ -158,3 +158,19 @@ Methods of detecting collisions: either detection or avoidance
 # MDIX
 
 Medium-Dependent Interface Crossover
+
+---
+
+# Virtual Local Area Network
+
+*VLANs, VLAN, Virtual Local Area Networks*
+
+LANs connected wirelessly
+
+---
+
+# Cisco Discovery Protocol
+
+*CDP*
+
+Proprietary service used to configure and troubleshoot devices. Sends out device information in unencrypted, unauthenticated broadcasts.

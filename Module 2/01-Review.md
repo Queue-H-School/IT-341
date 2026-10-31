@@ -27,7 +27,7 @@ PoE: power over ethernet indicator
 1. connect to console
 2. unplug the switch power cord
 3. reconnect power cord and press and the MODE button
-4. hold MODe until SYS turns solid green
+4. hold MODE until SYS turns solid green
 5. prompt becomes `switch:`
 
 <u>Using SVI</u>  
@@ -96,7 +96,6 @@ IOS filename with K9 will support cryptographic communication
 \- use PuTTY via PC to ssh to server  
 \- on the host device, use `Switch# show ip ssh` to see ssh data
 ## Packet Switching
-
 Ingress: into the port  
 Egress: out of the port
 
