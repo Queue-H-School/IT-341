@@ -1,4 +1,4 @@
-# Skills Exam
+# Skills Exam I
 ## Device Config ##
 <u>Basic Terminal Setup</u>  
 `> enable` switch to exec mode  
@@ -56,9 +56,6 @@ Ex: 10.0.0.0/16 $\rightarrow$ network is 10.0.0
 Ex: 192.168.1.0/24 $\rightarrow$ 192.168.1.0/26 = add 4 new networks
 
 ### Variable Length Subnet Masking (VLSM)
-![08fig40.jpg](images/08fig40.jpg)  
-[^1]
+![08fig40.jpg](images/08fig40.jpg)
 
 Use this to practice: [CompSciRocks](https://compsci.rocks/learn/networking/vlsm-practice/)
-
-[^1]: Academy, C., & Cisco Networking Academy Program,  author. (2013). Network Basics Companion Guide / Academy, Cisco. (1st edition). Cisco Press.

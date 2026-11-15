@@ -123,14 +123,6 @@ Assigned to a host when it resolves its IPv6 link local address
 
 ---
 
-# Link-Local Address
-
-*LLA, LLAs, Link-Local Address, Link-Local Addresses, Link Local Address, Link Local Addresses, Link-Local*
-
-Addresses that are assigned only in a single subnet.
-
----
-
 # Unique Local Addresses
 
 *ULA, ULAs, Unique Local Address, Unique Local Addresses*
@@ -174,3 +166,19 @@ LANs connected wirelessly
 *CDP*
 
 Proprietary service used to configure and troubleshoot devices. Sends out device information in unencrypted, unauthenticated broadcasts.
+
+---
+
+# Area Border Routers
+
+*ABR, ABRs*
+
+connect OSPF areas (often to area 0)
+
+---
+
+# Designation Router
+
+*DR, DRs, BDR, BDRs*
+
+OSPF control router. BDR is backup

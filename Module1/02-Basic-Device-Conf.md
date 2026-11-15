@@ -1,4 +1,4 @@
-# Lecture 2: Basic Device Configuration
+# Basic Device Configuration
 
 <u>Machine Architecture</u>  
 \- User interaction on GUI \-\-> Kernel interprets to machine code \-\-> Hardware reacts  

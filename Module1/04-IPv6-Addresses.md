@@ -1,4 +1,4 @@
-# Lecture 4: IPv6 Addresses #
+# IPv6 Addresses #
 
 **340 Undecillion address space**  
 \- genuinely an unfathomable amount of addresses

@@ -1,4 +1,4 @@
-# Lecture 3: IPv4 Address Structure #
+# IPv4 Address Structure #
 
 *Make sure you can easily convert to/from binary, hex, and dec*
 

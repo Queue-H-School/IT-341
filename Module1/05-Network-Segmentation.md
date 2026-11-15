@@ -1,4 +1,4 @@
-# Lecture 3: Network Segmentation
+# Network Segmentation
 
 <u>Broadcasting Review</u>  
 \- router is the last to receive a broadcast (does not propagate)  

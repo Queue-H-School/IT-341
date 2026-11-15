@@ -1,5 +1,5 @@
 
-# LECTURE 1: EXPLORING THE NETWORK #
+# Networking Today
 
 <u>Peer to peer network</u>  
 \- not centralized, not scalable, slow  

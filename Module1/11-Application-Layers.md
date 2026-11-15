@@ -1,4 +1,4 @@
-# OSI 5, 6, 7: Application Layers
+# OSI 5-7: Application Layers
 
 \- Session, Presentation, Application  
 \- Common applications: HTTP(S), TCP, Mail, TCP/UDP, DNS, DHCP
