@@ -18,7 +18,7 @@ Ex: 2001:0db8:0000:1111:0000:0000:0000:0200 → 2001:db8:0:1111::200
 
 <u>IPv6 Prefixes</u>  
 \- up to /128  
-\- reccomended to use a 64-bit interface id makes Stateless address autoconfig (SLAAC) and subnetting easier
+\- reccomended to use a 64-bit interface id makes Stateless Address Auto-Config (SLAAC) and subnetting easier
 
 <u>IPv6 Casting</u>  
 Unicast: identifies 1 unique interface  

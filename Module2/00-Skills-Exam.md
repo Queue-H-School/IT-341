@@ -4,14 +4,14 @@ Hostname, Passwords, Banner
 ```cisco
 enable
 hostname
-enable secret {pass}
+enable secret class
 
 line console 0
-password {pass}
+password cisco
 login
 
 line vty 0 4
-password {pass}
+password cisco
 login
 
 service password-encryption
@@ -93,7 +93,7 @@ copy running-config startup-config
 reload
 ```
 
-Passive-Interface
+Passive-Interface  
 \- for interfaces not connected to other OSPF routers
 ```cisco
 router ospf {id}

@@ -182,3 +182,19 @@ connect OSPF areas (often to area 0)
 *DR, DRs, BDR, BDRs*
 
 OSPF control router. BDR is backup
+
+---
+
+# Stateless Address Auto-Config
+
+*SLAAC*
+
+"Like having a DHCP without having a DHCP"
+
+---
+
+# Internet Control Message Protocol
+
+*ICMP*
+
+It is used by network devices, including routers, to send error messages and operational information indicating success or failure when communicating with another IP address

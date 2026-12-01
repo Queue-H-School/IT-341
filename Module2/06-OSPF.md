@@ -125,7 +125,7 @@ note left of f
 	Link-State databases are complete and accurate. LSUs are sent as needed and every 30 minutes.
 end note
 
-d --> i : router recieves Hello packet
+d -$rightarrow$ i : router recieves Hello packet
 i --> 2 : hello packet contains Router ID of the sender
 
 state Synchronization {
