@@ -91,14 +91,6 @@ period for which traffic is valid
 
 ---
 
-# DHCP
-
-*DHCP*
-
-Dynamic Host Configuration Protocol
-
----
-
 # Frame Check Sequence
 
 *frame check sequence, FCS, Frame Check Sequences, frame check sequences*
@@ -112,14 +104,6 @@ frame checksum (layer 2)
 *SACK, selective acknowledgement, Selective Acknowledgements, SACKs, selective acknowledgements*
 
 a new version of ACK that reduces redundancy
-
----
-
-# Unspecified Address
-
-*Unspecified Addresses*
-
-Assigned to a host when it resolves its IPv6 link local address
 
 ---
 

@@ -69,7 +69,8 @@ Normal Flooding: $2(\frac{n(n-2)}{2}) = n^2 - 1$
 DR Flooding:  
 	\- collects and distributes LSAs to prevent overwhelm
 
-<u>Point-to-Point Links</u>
+<u>Point-to-Point Links</u>  
+**What??**
 
 ### Link-State Operation
 \- establish adjacencies (exchange hello packets)  
@@ -125,7 +126,7 @@ note left of f
 	Link-State databases are complete and accurate. LSUs are sent as needed and every 30 minutes.
 end note
 
-d -$rightarrow$ i : router recieves Hello packet
+d --> i : router recieves Hello packet
 i --> 2 : hello packet contains Router ID of the sender
 
 state Synchronization {

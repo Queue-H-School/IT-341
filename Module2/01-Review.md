@@ -64,7 +64,7 @@ output: prevented outgoing datagrams
 collisions: number of messages retransmitted due to Ethernet collision (never on full-duplex)  
 late collision: collision that occurs after 512 bits of frame have been transmitted (excessive cable length most common)
 
-<u>Loopback *Interface*</u>  
+<u>Loopback "Interface"</u>  
 \- not a loopback address (127.0.0.1)  
 \- used to simulate a link to the internet
 

@@ -68,10 +68,10 @@ specify vlans allowed on trunk `Switch(config-if)# switchport trunk allowed {add
 \- default mode is dynamic auto  
 `Switch(config-if)# no negoatiate` disables DTP
 
-access: static access mode and and seeks to convert neighboring interface to trunk  
-dynamic auto:  will become trunk interface if the neighboring interface is also trunk  
-dynamic desirable:  seeks to become trunk by negotiating with other auto or desirable interfaces  
-trunk: static trunk mode and seeks to convert neighboring interface to trunk
+**access**: static access mode and and seeks to convert neighboring interface to trunk  
+**auto**:  will become trunk interface if the neighboring interface is also trunk  
+**desirable**:  seeks to become trunk by negotiating with other auto or desirable interfaces  
+**trunk**: static trunk mode and seeks to convert neighboring interface to trunk
 
 ## Inter-VLAN Routing
 
@@ -105,7 +105,7 @@ create a subinterface: `encapsulation dot1q [vlan] {native}`
 \- every VLAN needs a corresponding SVI  
 \- don't forget no shut  
 \- configure ip routing  
-create an svi: `interface vlan [vlan]`
+\- create an svi: `interface vlan [vlan]`
 
 ## VLAN Security Protocols
 
