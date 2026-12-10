@@ -5,7 +5,7 @@
 <u>DORA</u>  
 **D**iscover $\rightarrow$  client broadcasts to identify DHCP servers (DHCPDISCOVER)  
 **O**ffer $\rightarrow$ DHCP host offers client an available address (first-come, first-serve) (DHCPOFFER)  
-**R**equest: $\rightarrow$from client to accept offer  (DCHPREQUEST)  
+**R**equest: $\rightarrow$ from client to accept offer  (DCHPREQUEST)  
 **A**ck $\rightarrow$ from host to confirm (DHCPACK) or deny (DHCPNAK) assignment
 
 <u>Lease Renewal</u>  

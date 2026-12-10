@@ -53,4 +53,3 @@ show interfaces port-channel
 show etherchannel summary
 show etherchannel port-channel
 ```
-

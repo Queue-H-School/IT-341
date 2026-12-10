@@ -68,7 +68,7 @@ Violation: what to do after a violation
 
 <u>Use DHCP Snooping</u>  
 \- use on untrusted ports  
-	\- admin managed devices, and some trunk links and server ports are typically trusted  
+\- admin managed devices, and some trunk links and server ports are typically trusted  
 \- filters DHCP messages and rate-limits traffic
 
 <u>DHCP Snooping Binding Table</u>  

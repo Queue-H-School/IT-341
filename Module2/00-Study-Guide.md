@@ -16,7 +16,7 @@ Unknown: 255
 
 <u>Switch Boot Sequence</u>
 1. POST program tests CPU, DRAM, and flash file system
-2. boot loader
+2. boot loader loads
 3. boot performs low-level CPU initialization to check for memory
 4. boot loader initializes the flash file system
 5. boot loader locates and loads default IOS
@@ -39,8 +39,8 @@ PoE: power over ethernet indicator
 <u>Forwarding Methods</u>  
 \- store and forward (check CRC)  
 \- cut through  
+	\- fragment free (read 64 bits not a runt, then forward)  
 	\- fast forward (read dest, then forward)  
-	\- fragment free (read 64 bits not a runt, then forward)
 	
 <u>Configure SSH</u>  
 1. configure a domain name  
@@ -142,11 +142,9 @@ Violation: what to do after a violation
 <u>Use DHCP Snooping</u>  
 \- use on untrusted ports  
 	\- admin managed devices, and some trunk links and server ports are typically trusted  
-\- filters DHCP messages and rate-limits traffic
-
-<u>DHCP Snooping Binding Table</u>  
-\- source mac address of untrusted device and assigned ip address  
-\- mac address and ip address are bound together
+\- filters DHCP messages and rate-limits traffic  
+\- mac address and ip address are bound together  
+	\- source mac address of untrusted device and assigned ip address  
 
 ## Routing
 
@@ -159,7 +157,7 @@ Violation: what to do after a violation
 
 **Default route**: static or dynamically configured next-hop address to use when the longest match is 0  
 **Administrative Distance**: ranked "trustworthiness" of a route (low is better)  
-**Stub Network**: only one way in and out of the network (set up a default route)
+**Stub Network**: only one way in and out of the network (set up a static route)
 
 ### Forwarding
 
@@ -196,7 +194,7 @@ ipv6 route ipv6prefix/length {ipv6addr | interface [ipv6addr]} [distance]
 
 <u>Host Routes</u>  
 \- not a network address  
-\- 32 bit (IPv4) or 128 bit (IPv6) mask  
+\- 32 bit or 128 bit mask  
 \- automatically installed when router IP is configured (packets meant for router)  
 \- manually or dynamically configured
 
@@ -302,7 +300,7 @@ ipv6 route ipv6prefix/length {ipv6addr | interface [ipv6addr]} [distance]
 \- DR for life (no upsets) unless reset is triggered
 
 <u>Updating Adjancencies</u>  
-Normal Flooding: $2(\frac{n(n-2)}{2}) = n^2 - 1$  
+Normal Flooding: $2(\frac{n(n-1)}{2}) = n^2 - 1$  
 	\- no DR  
 DR Flooding:  
 	\- collects and distributes LSAs to prevent overwhelm
@@ -420,32 +418,28 @@ l --> f : SPF algorithm runs
 \- same duplex  
 \- same VLAN config
 
-|      | Force Channel | Purse Port Channel | Allow Channel if other Port Requests |
-| ---- | ------------- | ------------------ | ------------------------------------ |
-| PAgP | On            | Desirable          | Auto                                 |
-| LACP | On            | Active             | Passive                              |
+|      | Force Channel | Pursue Port Channel | Allow Channel if other Port Requests |
+| ---- | ------------- | ------------------- | ------------------------------------ |
+| PAgP | On            | Desirable           | Auto                                 |
+| LACP | On            | Active              | Passive                              |
 
 <u>Config Steps</u>  
 \- specify interfaces to aggergative  
 \- create channel interface with `channel-group id mode active`  
 \- update settings with `interface port-channel id`
 
----
+### EtherChannel Codes
 
-**OSPF (Open Shortest Path First)**  
-OSPF cost calculation using default reference bandwidth  
+<u>Layer</u>  
+**S**: Switch (layer 2)  
+**R**: Router (layer 3)  
 
-OSPFv2 configuration and troubleshooting  
-Identifying identical data structures among OSPF routers  
+<u>State</u>  
+**U**: Up  
+**D**: Down
 
-**Other**  
-Best practices for preventing VLAN hopping  
-Using 'ip helper-address' for DHCP relay  
-Excluding DHCP addresses and configuration issues  
-Security policy with sticky MAC addresses
-
-**IEEE 802.1Q header size (in bits)**  
-Switch port configuration issues  
-Allowed VLANs and native VLAN issues on trunks  
-Interface type for packet forwarding decisions  
-Reading output of 'show interfaces' and interface resets
+<u>Flags</u>  
+**P**: The member is bundled and passing traffic.  
+**I**: Stand-alone: the port is up but did not join the bundle, usually because the far end is not negotiating.  
+**s**: Suspended: the port’s configuration does not match the other members (speed, duplex, VLANs, trunk settings).  
+**D**: The member port is down.
